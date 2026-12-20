@@ -36,6 +36,10 @@
             <directory>src/main/java</directory>
             <includes><include>**/*.java</include></includes>
         </fileSet>
+        <fileSet filtered="true" packaged="true" encoding="UTF-8">
+            <directory>src/test/java</directory>
+            <includes><include>**/*.java</include></includes>
+        </fileSet>
         <fileSet filtered="true" encoding="UTF-8">
             <directory>src/main/resources</directory>
             <includes><include>**/*</include></includes>
@@ -52,6 +56,7 @@
             <directory></directory>
             <includes>
                 <include>__gitignore__</include>
+                <include>lombok.config</include>
                 <include>.dockerignore</include>
                 <include>__gitattributes__</include>
                 <include>mvnw</include>
